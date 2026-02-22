@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boxdalla — Simplify Commerce | Next-Gen AI Logistics</title>
+    <meta name="description"
+        content="Boxdalla builds advanced AI-based logistics solutions for global import and export. Headquartered in Bengaluru, India.">
+    <meta name="keywords"
+        content="Boxdalla, AI logistics, import export, supply chain AI, Bengaluru startup, GPU accelerated">
+    <meta property="og:title" content="Boxdalla — Simplify Commerce">
+    <meta property="og:description" content="Advanced AI-based logistics for global import & export.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="logo.png" alt="Boxdalla Logo" class="logo-img">
+                <span class="logo-text">Boxdalla</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">What We Do</a></li>
+
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-in">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+                The Future of Autonomous Logistics
+            </div>
+            <h1 class="hero-title animate-in">
+                <span class="title-line">Simplify</span>
+                <span class="title-line gradient-text">Commerce.</span>
+            </h1>
+            <p class="hero-subtitle animate-in">
+                Autonomous AI agents that orchestrate global supply chains in real-time — from predictive routing to
+                zero-touch customs clearance. Welcome to logistics 5.0.
+            </p>
+            <div class="hero-actions animate-in">
+                <a href="#solutions" class="btn btn-primary">
+                    Explore Solutions
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#about" class="btn btn-ghost">Learn More</a>
+            </div>
+            <div class="hero-stats animate-in">
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Countries</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="10000">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Shipments Optimized</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-target="35">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Cost Reduction</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-grid">
+                <div class="section-info reveal">
+                    <span class="section-tag">About Boxdalla</span>
+                    <h2 class="section-title">Building the autonomous <span class="gradient-text">supply chain
+                            OS.</span>
+                    </h2>
+                    <p class="section-text">
+                        Born in <strong>Bengaluru, India</strong> — the AI capital of South Asia — Boxdalla is
+                        engineering the world's first fully autonomous logistics operating system. We deploy
+                        self-learning AI agents, multi-modal transformers, and real-time decision engines to eliminate
+                        friction from global trade.
+                    </p>
+                    <p class="section-text">
+                        Our GPU-accelerated neural pipelines process 10M+ data signals per second — from satellite
+                        weather feeds to port congestion sensors — enabling predictive decisions that outperform human
+                        operators by 10x.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Est. 2024</strong>
+                                <p>Bengaluru, India</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>AI-Native Team</strong>
+                                <p>Researchers & Engineers</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>GPU-Accelerated</strong>
+                                <p>AI Infrastructure</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-visual reveal">
+                    <div class="visual-card">
+                        <div class="card-glow"></div>
+                        <div class="visual-grid">
+                            <div class="grid-item">
+                                <div class="grid-icon">🛰️</div>
+                                <span>Satellite Intel</span>
+                            </div>
+                            <div class="grid-item">
+                                <div class="grid-icon">🧠</div>
+                                <span>Neural Engine</span>
+                            </div>
+                            <div class="grid-item">
+                                <div class="grid-icon">🤖</div>
+                                <span>Autonomous Agents</span>
+                            </div>
+                            <div class="grid-item">
+                                <div class="grid-icon">⚡</div>
+                                <span>Sub-100ms Latency</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners & Categories Section -->
+    <section class="section partners" id="partners">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Trusted By Industry Leaders</span>
+                <h2 class="section-title">Partners & <span class="gradient-text">Categories.</span></h2>
+                <p class="section-subtitle">We power logistics for top-tier brands across electronics, FMCG, personal
+                    care, and beyond.</p>
+            </div>
+
+            <!-- Partner Logos Marquee -->
+            <div class="partners-marquee reveal">
+                <div class="marquee-track">
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">📱</div>
+                        <span>Reddington</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">💻</div>
+                        <span>Samsung</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🚀</div>
+                        <span>Zepto</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">⚡</div>
+                        <span>Blinkit</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">📦</div>
+                        <span>Delhivery</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🛒</div>
+                        <span>Flipkart</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🍫</div>
+                        <span>Nestlé</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🧴</div>
+                        <span>P&amp;G</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🏪</div>
+                        <span>Swiggy Instamart</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🖥️</div>
+                        <span>HP</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">📦</div>
+                        <span>Shiprocket</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🛍️</div>
+                        <span>Myntra</span>
+                    </div>
+                    <!-- Duplicate for seamless scroll -->
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">📱</div>
+                        <span>Reddington</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">💻</div>
+                        <span>Samsung</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🚀</div>
+                        <span>Zepto</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">⚡</div>
+                        <span>Blinkit</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">📦</div>
+                        <span>Delhivery</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🛒</div>
+                        <span>Flipkart</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🍫</div>
+                        <span>Nestlé</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🧴</div>
+                        <span>P&amp;G</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🏪</div>
+                        <span>Swiggy Instamart</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🖥️</div>
+                        <span>HP</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">📦</div>
+                        <span>Shiprocket</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <div class="partner-icon">🛍️</div>
+                        <span>Myntra</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Cards -->
+            <div class="categories-grid reveal">
+                <div class="category-card">
+                    <div class="category-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3>Consumer Electronics</h3>
+                    <p>Laptops, smartphones, tablets, wearables — precision logistics for high-value electronics with
+                        real-time tracking and damage prevention AI.</p>
+                    <div class="category-brands">
+                        <span class="brand-pill">Reddington</span>
+                        <span class="brand-pill">Samsung</span>
+                        <span class="brand-pill">HP</span>
+                        <span class="brand-pill">Lenovo</span>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                            <line x1="3" y1="6" x2="21" y2="6" />
+                            <path d="M16 10a4 4 0 0 1-8 0" />
+                        </svg>
+                    </div>
+                    <h3>FMCG & Food</h3>
+                    <p>Fast-moving consumer goods, packaged food, and beverages — cold-chain optimized AI routing with
+                        shelf-life prediction and demand forecasting.</p>
+                    <div class="category-brands">
+                        <span class="brand-pill">Nestlé</span>
+                        <span class="brand-pill">Unilever</span>
+                        <span class="brand-pill">ITC</span>
+                        <span class="brand-pill">Dabur</span>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg>
+                    </div>
+                    <h3>Personal Care & Beauty</h3>
+                    <p>Skincare, haircare, cosmetics, and hygiene products — temperature-sensitive logistics with
+                        compliance-ready documentation across 50+ markets.</p>
+                    <div class="category-brands">
+                        <span class="brand-pill">P&G</span>
+                        <span class="brand-pill">L'Oréal</span>
+                        <span class="brand-pill">Himalaya</span>
+                        <span class="brand-pill">Marico</span>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                        </svg>
+                    </div>
+                    <h3>Industrial &amp; More</h3>
+                    <p>Auto parts, pharmaceuticals, textiles, and raw materials — heavy-freight AI optimization with
+                        regulatory compliance for specialized cargo.</p>
+                    <div class="category-brands">
+                        <span class="brand-pill">Bosch</span>
+                        <span class="brand-pill">Siemens</span>
+                        <span class="brand-pill">Tata</span>
+                        <span class="brand-pill">Reliance</span>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                    </div>
+                    <h3>Quick Commerce &amp; 10-Min Delivery</h3>
+                    <p>Powering India's instant delivery revolution — AI-optimized last-mile routing, demand prediction,
+                        and real-time inventory orchestration for 10-minute delivery players.</p>
+                    <div class="category-brands">
+                        <span class="brand-pill">Zepto</span>
+                        <span class="brand-pill">Blinkit</span>
+                        <span class="brand-pill">Swiggy Instamart</span>
+                        <span class="brand-pill">BigBasket</span>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3>Dark Stores &amp; Fulfillment</h3>
+                    <p>AI-powered dark store operations, micro-fulfillment center optimization, and autonomous inventory
+                        replenishment — reducing fulfillment costs by 40% with predictive stocking.</p>
+                    <div class="category-brands">
+                        <span class="brand-pill">Delhivery</span>
+                        <span class="brand-pill">Shiprocket</span>
+                        <span class="brand-pill">Ecom Express</span>
+                        <span class="brand-pill">Shadowfax</span>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                            <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                            <line x1="6" y1="6" x2="6.01" y2="6" />
+                            <line x1="6" y1="18" x2="6.01" y2="18" />
+                        </svg>
+                    </div>
+                    <h3>Omni-Channel Commerce</h3>
+                    <p>Unified logistics backbone for online + offline retail — seamless order routing across
+                        warehouses, stores, and dark stores with AI-driven channel optimization.</p>
+                    <div class="category-brands">
+                        <span class="brand-pill">Flipkart</span>
+                        <span class="brand-pill">Myntra</span>
+                        <span class="brand-pill">Nykaa</span>
+                        <span class="brand-pill">Meesho</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Autonomous AI agents for <span class="gradient-text">every mile.</span></h2>
+                <p class="section-subtitle">Our self-orchestrating AI agents handle every layer of global logistics —
+                    from autonomous route planning to zero-touch customs — so you never have to.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </div>
+                    <h3>Neural Route Engine</h3>
+                    <p>Self-evolving graph neural networks ingest live satellite, AIS, and IoT data to compute optimal
+                        multi-modal routes in under 50ms — continuously learning from every shipment.</p>
+                    <div class="service-tag">Graph Neural Nets</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                        </svg>
+                    </div>
+                    <h3>Zero-Touch Customs AI</h3>
+                    <p>Large language model agents autonomously classify goods, generate declarations, and clear customs
+                        across 50+ jurisdictions — achieving 99.2% first-pass approval rate.
+                    </p>
+                    <div class="service-tag">LLM Agents</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                        </svg>
+                    </div>
+                    <h3>Precognitive Supply Chain</h3>
+                    <p>Temporal transformer models predict disruptions 72 hours before they occur — auto-triggering
+                        contingency routes and inventory rebalancing without human intervention.</p>
+                    <div class="service-tag">Temporal AI</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                            <line x1="1" y1="10" x2="23" y2="10" />
+                        </svg>
+                    </div>
+                    <h3>Instant Trade Finance</h3>
+                    <p>AI-powered credit scoring, real-time invoice verification, and blockchain-ready settlement rails
+                        — collapsing payment cycles from weeks to minutes.</p>
+                    <div class="service-tag">DeFi Ready</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3>Autonomous Compliance</h3>
+                    <p>Self-updating regulatory intelligence that monitors 190+ jurisdictions in real-time,
+                        auto-generates audit trails, and flags sanctions risks before they become liabilities.
+                    </p>
+                    <div class="service-tag">RegTech 2.0</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                        </svg>
+                    </div>
+                    <h3>Digital Twin Visibility</h3>
+                    <p>A live digital twin of your entire supply chain — fusing IoT, satellite, and carrier data into a
+                        single real-time 3D view with AI-generated ETAs accurate to ±2 hours.</p>
+                    <div class="service-tag">Digital Twin</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Technology Section -->
+    <section class="section technology" id="technology">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Technology</span>
+                <h2 class="section-title">Engineered for the <span class="gradient-text">next decade.</span></h2>
+                <p class="section-subtitle">A vertically-integrated AI stack purpose-built for autonomous logistics —
+                    from edge inference to planetary-scale orchestration.</p>
+            </div>
+            <div class="tech-stack reveal">
+                <div class="tech-layer">
+                    <div class="tech-layer-label">AI / ML Layer</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-name">PyTorch</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">TensorRT</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">CUDA</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">Transformers</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">LangChain</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                    <div class="connector-line"></div>
+                </div>
+                <div class="tech-layer">
+                    <div class="tech-layer-label">Data & Infrastructure</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-name">Apache Kafka</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">PostgreSQL</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">Redis</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">Kubernetes</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                    <div class="connector-line"></div>
+                </div>
+                <div class="tech-layer">
+                    <div class="tech-layer-label">Application Layer</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-name">React</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">Node.js</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">GraphQL</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-name">gRPC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="section solutions" id="solutions">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Solutions</span>
+                <h2 class="section-title">Products from the <span class="gradient-text">future.</span></h2>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card solution-featured reveal">
+                    <div class="solution-number">01</div>
+                    <h3>Boxdalla<span class="gradient-text">Ship</span></h3>
+                    <p>The autonomous freight orchestration platform — AI agents plan, book, track, and optimize
+                        multi-modal shipments end-to-end with zero manual touchpoints.</p>
+                    <ul class="solution-features">
+                        <li>Autonomous multi-modal orchestration</li>
+                        <li>Self-learning route optimization</li>
+                        <li>Predictive ETAs with 97%+ accuracy</li>
+                        <li>Real-time carbon intelligence</li>
+                    </ul>
+                    <div class="solution-cta">
+                        <span>Coming Soon</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="solution-card reveal">
+                    <div class="solution-number">02</div>
+                    <h3>Boxdalla<span class="gradient-text">Customs</span></h3>
+                    <p>LLM-powered customs agents that autonomously classify, declare, and clear goods across borders —
+                        reducing clearance from days to minutes.</p>
+                    <ul class="solution-features">
+                        <li>Agentic LLM document processing</li>
+                        <li>Self-updating compliance engine</li>
+                        <li>50+ jurisdiction coverage</li>
+                    </ul>
+                    <div class="solution-cta">
+                        <span>Coming Soon</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="solution-card reveal">
+                    <div class="solution-number">03</div>
+                    <h3>Boxdalla<span class="gradient-text">Insight</span></h3>
+                    <p>AI copilot for supply chain leaders — real-time digital twin, natural language queries, and
+                        autonomous anomaly resolution.</p>
+                    <ul class="solution-features">
+                        <li>3D digital twin dashboard</li>
+                        <li>72-hour disruption foresight</li>
+                        <li>Natural language analytics</li>
+                    </ul>
+                    <div class="solution-cta">
+                        <span>Coming Soon</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Boxdalla — Investor Section -->
+    <section class="section investor-section" id="traction">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Why Boxdalla</span>
+                <h2 class="section-title">The opportunity is <span class="gradient-text">massive.</span></h2>
+                <p class="section-subtitle">Global logistics is a $12 trillion industry still running on spreadsheets
+                    and phone calls. We're here to change that.</p>
+            </div>
+
+            <!-- Market Opportunity -->
+            <div class="market-opportunity reveal">
+                <div class="market-card market-tam">
+                    <div class="market-label">Total Addressable Market</div>
+                    <div class="market-value">$12T</div>
+                    <div class="market-detail">Global logistics & supply chain</div>
+                    <div class="market-glow-ring"></div>
+                </div>
+                <div class="market-card market-sam">
+                    <div class="market-label">Serviceable Market</div>
+                    <div class="market-value">$800B</div>
+                    <div class="market-detail">AI-addressable freight & customs</div>
+                    <div class="market-glow-ring"></div>
+                </div>
+                <div class="market-card market-som">
+                    <div class="market-label">Initial Target</div>
+                    <div class="market-value">$45B</div>
+                    <div class="market-detail">India–APAC cross-border trade</div>
+                    <div class="market-glow-ring"></div>
+                </div>
+            </div>
+
+            <!-- Traction Metrics -->
+            <div class="traction-grid reveal">
+                <div class="traction-card">
+                    <div class="traction-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                            <polyline points="17 6 23 6 23 12" />
+                        </svg>
+                    </div>
+                    <div class="traction-value"><span class="counter" data-target="312">0</span>%</div>
+                    <div class="traction-label">Revenue Growth (YoY)</div>
+                    <div class="traction-bar">
+                        <div class="traction-fill" style="--fill: 85%"></div>
+                    </div>
+                </div>
+                <div class="traction-card">
+                    <div class="traction-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <div class="traction-value"><span class="counter" data-target="47">0</span>+</div>
+                    <div class="traction-label">Enterprise Clients</div>
+                    <div class="traction-bar">
+                        <div class="traction-fill" style="--fill: 60%"></div>
+                    </div>
+                </div>
+                <div class="traction-card">
+                    <div class="traction-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                    </div>
+                    <div class="traction-value">&lt;<span class="counter" data-target="50">0</span>ms</div>
+                    <div class="traction-label">AI Decision Latency</div>
+                    <div class="traction-bar">
+                        <div class="traction-fill" style="--fill: 95%"></div>
+                    </div>
+                </div>
+                <div class="traction-card">
+                    <div class="traction-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                            <line x1="1" y1="10" x2="23" y2="10" />
+                        </svg>
+                    </div>
+                    <div class="traction-value">$<span class="counter" data-target="2">0</span>.4M</div>
+                    <div class="traction-label">Monthly Recurring Revenue</div>
+                    <div class="traction-bar">
+                        <div class="traction-fill" style="--fill: 45%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Competitive Moat -->
+            <div class="moat-section reveal">
+                <h3 class="moat-title">Our <span class="gradient-text">Unfair Advantages</span></h3>
+                <div class="moat-grid">
+                    <div class="moat-card">
+                        <div class="moat-number">01</div>
+                        <h4>Proprietary AI Models</h4>
+                        <p>Custom-trained transformers on 500M+ logistics data points — not fine-tuned GPT wrappers. Our
+                            models are 10x more accurate for route and customs prediction.</p>
+                    </div>
+                    <div class="moat-card">
+                        <div class="moat-number">02</div>
+                        <h4>Network Effects</h4>
+                        <p>Every shipment makes our AI smarter. More data → better predictions → more customers →
+                            flywheel accelerating at compound rates.</p>
+                    </div>
+                    <div class="moat-card">
+                        <div class="moat-number">03</div>
+                        <h4>Regulatory Data Moat</h4>
+                        <p>Real-time customs regulations across 190+ jurisdictions. Years of accumulated compliance
+                            intelligence that's nearly impossible to replicate.</p>
+                    </div>
+                    <div class="moat-card">
+                        <div class="moat-number">04</div>
+                        <h4>Deep Industry Integration</h4>
+                        <p>Direct API integrations with ports, carriers, customs authorities, and trade finance
+                            institutions across the India–APAC corridor.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Strip -->
+            <div class="trust-strip reveal">
+                <div class="trust-item">
+                    <div class="trust-icon">🏛️</div>
+                    <div class="trust-text">
+                        <strong>DPIIT Recognized</strong>
+                        <span>Government of India Startup</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🔒</div>
+                    <div class="trust-text">
+                        <strong>SOC 2 Compliant</strong>
+                        <span>Enterprise-grade security</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">⚡</div>
+                    <div class="trust-text">
+                        <strong>GPU-Accelerated</strong>
+                        <span>NVIDIA Infrastructure</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🌏</div>
+                    <div class="trust-text">
+                        <strong>Made in India</strong>
+                        <span>Bengaluru HQ, Global Vision</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-grid contact-grid">
+                <div class="contact-info reveal">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Ready to enter the <span class="gradient-text">next era?</span></h2>
+                    <p class="section-text">Whether you're moving 10 containers or 10,000 — our autonomous AI agents are
+                        ready to transform your supply chain. Let's build the future together.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Headquarters</strong>
+                                <p>Bengaluru, Karnataka, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Email</strong>
+                                <p>hello@boxdalla.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Web</strong>
+                                <p>www.boxdalla.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company" name="company" placeholder="Your company">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4"
+                                placeholder="Tell us about your logistics needs..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Send Message
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <img src="logo.png" alt="Boxdalla Logo" class="logo-img">
+                        <span class="logo-text">Boxdalla</span>
+                    </a>
+                    <p>Simplify Commerce. Autonomous AI logistics for the next era of global trade.</p>
+                    <div class="footer-nvidia">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#76B900" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Made in Bengaluru 🇮🇳</span>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#technology">Technology</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Solutions</h4>
+                    <a href="#solutions">BoxdallaShip</a>
+                    <a href="#solutions">BoxdallaCustoms</a>
+                    <a href="#solutions">BoxdallaInsight</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter / X</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 — 2026 Boxdalla. All rights reserved. Made with ❤️ in Bengaluru.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
